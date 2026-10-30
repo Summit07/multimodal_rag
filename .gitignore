@@ -1,0 +1,14 @@
+
+
+venv
+.venv
+.env
+__pycache__
+
+node_modules
+.next
+.env.local
+.env.example
+tests*
+frontend_legacy
+run.sh

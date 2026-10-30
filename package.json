@@ -1,0 +1,12 @@
+{
+  "name": "multimodal-rag-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "dev:frontend": "npm --prefix frontend run dev:frontend",
+    "dev:backend": ".venv/bin/python run_backend.py || python3 run_backend.py",
+    "build": "npm --prefix frontend run build"
+  }
+}
+
