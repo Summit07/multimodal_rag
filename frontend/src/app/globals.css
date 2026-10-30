@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 17, 24, 39;
+  --background-rgb: 249, 250, 251;
+}
+
+.dark {
+  --foreground-rgb: 243, 244, 246;
+  --background-rgb: 15, 23, 42;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background-color: rgb(var(--background-rgb));
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Chunk text styling and overlap highlights */
+.chunk-text mark.prev {
+  background-color: #fde68a;
+  color: #78350f;
+  padding: 0.1rem 0.2rem;
+  border-radius: 0.2rem;
+}
+.dark .chunk-text mark.prev {
+  background-color: #854d0e;
+  color: #fef08a;
+}
+
+.chunk-text mark.next {
+  background-color: #bfdbfe;
+  color: #1e3a8a;
+  padding: 0.1rem 0.2rem;
+  border-radius: 0.2rem;
+}
+.dark .chunk-text mark.next {
+  background-color: #1e40af;
+  color: #dbeafe;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.4);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 163, 175, 0.7);
+}
+

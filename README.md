@@ -197,11 +197,9 @@ graph TB
 
 ```text
 multimodal_rag/
-├── README.md                      # Primary project documentation (current)
-├── README_old.md                  # Preserved legacy documentation
+├── README.md                      # Project documentation
 ├── requirements.txt               # Python package dependencies
 ├── package.json                   # Root workspace scripts (concurrent runners)
-├── run.sh                         # Unified startup bash script
 ├── run_backend.py                 # Standalone FastAPI launcher script
 ├── pytest.ini                     # Pytest suite configuration
 │
@@ -268,19 +266,11 @@ multimodal_rag/
 │   └── word_processor.py          # Word DOCX paragraph & table processor
 │
 ├── sample_files/                  # Demo files for immediate testing
-│   ├── sample_course_catalog.xlsx
-│   ├── sample_course_overview.txt
-│   ├── sample_rag_architecture_notes.pdf
-│   └── sample_training_policy.docx
+│   ├── sample_rag_architecture_notes.pdf  
 │
 ├── scripts/
 │   └── generate_sample_files.py   # Utility to regenerate sample files
-│
-└── tests/                         # Comprehensive unit & integration test suite
-    ├── test_chunker.py
-    ├── test_document_loaders.py
-    ├── test_metadata.py
-    └── test_retrieval.py
+
 ```
 
 ---
